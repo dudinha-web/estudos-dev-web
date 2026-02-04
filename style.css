@@ -70,29 +70,6 @@ li {
     border-radius: 50px;
 }
 
-/*
-.conteudo {
-    width: 450px;
-    display: flex;
-    flex-direction: column;
-    padding: 38px 0 0 75px;
-    margin-top: 24px;
-    gap: 32px;
+.infosPerfilTextos {
+    font-family: "Open Sans";
 }
-
-.conteudo > h1 {
-    font-family: "Caveat";
-    text-align: center;
-}
-
-.listacontato {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 8px;
-}
-
-.listacontato > img {
-    width: 54px;
-    height: 54px;
-}*/
