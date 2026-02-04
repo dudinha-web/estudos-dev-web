@@ -1,0 +1,98 @@
+:root {
+  --primary-color: #ffffff;
+  --text-color: #000000;
+  --bg-color1: #ffffff;
+  --bg-color2: #f2f2f2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul,
+li {
+  list-style: none;
+}
+
+.conteudoPrincipal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.molduraCaderno {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    background-image: url(/img/background.png);
+    background-size: 485px;
+    background-repeat: no-repeat;
+    background-position: 50%;
+    height: 100vh;
+    width: 35%;
+    padding: 54px 0 54px 54px;
+    gap: 24px;
+}
+
+.molduraCaderno > h1 {
+    font-family: "Caveat";
+    text-align: center;
+}
+
+.conteudoCaderno {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    overflow-y: scroll;
+}
+
+.itemLista {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    background-color: #F5F5F5;
+    padding: 12px 24px;
+    border-radius: 8px
+}
+
+.infosPerfil {
+    display: flex;
+    gap: 12px
+}
+
+.imagemPerfil {
+    width: 48px;
+    height: auto;
+    border-radius: 50px;
+}
+
+/*
+.conteudo {
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    padding: 38px 0 0 75px;
+    margin-top: 24px;
+    gap: 32px;
+}
+
+.conteudo > h1 {
+    font-family: "Caveat";
+    text-align: center;
+}
+
+.listacontato {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+.listacontato > img {
+    width: 54px;
+    height: 54px;
+}*/
